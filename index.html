@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahulat | One app for everyday services</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Sahulat home">
+        <img src="favicon.ico" alt="" width="28" height="28">
+        <span><span class="logo-ink">Sahu</span><span class="logo-green">lat</span></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#providers">Providers</a></li>
+          <li><a href="#booking">Book</a></li>
+          <li><a href="#my-bookings">My Bookings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 1. LANDING / HERO ============ -->
+    <section class="hero">
+      <div class="container">
+        <h1>Sahulat: one app for everyday services</h1>
+        <p class="lead">Book, pay for and track home services, health appointments, bills and tutoring, all in one place.</p>
+
+        <form class="search-box" action="#providers" role="search" aria-label="Search services">
+          <label for="search-input" class="sr-only">Search for a service or provider</label>
+          <input type="search" id="search-input" placeholder="Search plumber, electrician, cleaner...">
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <h2 class="section-title">Our services</h2>
+        <div class="card-grid">
+          <article class="card category-card">
+            <div class="icon" aria-hidden="true">🛠️</div>
+            <h3>Home Services</h3>
+            <p>Plumbers, electricians, cleaners and AC repair at your door.</p>
+            <a class="btn btn-outline" href="#providers">Find providers</a>
+          </article>
+          <article class="card category-card">
+            <div class="icon" aria-hidden="true">🩺</div>
+            <h3>Health</h3>
+            <p>Book doctor and lab appointments without the queue.</p>
+            <span class="badge badge-soon">Coming soon</span>
+          </article>
+          <article class="card category-card">
+            <div class="icon" aria-hidden="true">💡</div>
+            <h3>Bills &amp; Top-ups</h3>
+            <p>Pay utility bills and mobile top-ups in seconds.</p>
+            <span class="badge badge-soon">Coming soon</span>
+          </article>
+          <article class="card category-card">
+            <div class="icon" aria-hidden="true">📚</div>
+            <h3>Education</h3>
+            <p>Tutors for school, college and new skills.</p>
+            <span class="badge badge-soon">Coming soon</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. PROVIDER LISTING ============ -->
+    <section class="section section-mint" id="providers">
+      <div class="container">
+        <h2 class="section-title">Home Services providers</h2>
+
+        <form class="filters" aria-label="Filter providers">
+          <div class="field">
+            <label for="f-category">Category</label>
+            <select id="f-category">
+              <option>All categories</option>
+              <option>Plumbing</option>
+              <option>Electrical</option>
+              <option>Cleaning</option>
+              <option>AC Repair</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-area">Area</label>
+            <select id="f-area">
+              <option>All areas</option>
+              <option>Gulshan-e-Iqbal</option>
+              <option>North Nazimabad</option>
+              <option>DHA</option>
+              <option>Korangi</option>
+            </select>
+          </div>
+          <button type="reset" class="btn btn-outline">Clear</button>
+        </form>
+
+        <div class="card-grid">
+          <article class="card provider-card">
+            <div class="provider-top">
+              <div class="avatar" aria-hidden="true">AK</div>
+              <div><h3>Ali Khan</h3><p class="meta">Plumbing</p></div>
+            </div>
+            <p class="meta">Areas: North Nazimabad, Gulshan-e-Iqbal</p>
+            <p class="meta"><span class="rating">★ 4.7</span></p>
+            <span class="badge badge-verified">✓ Verified</span>
+            <div class="provider-actions">
+              <a class="btn btn-outline btn-sm" href="#profile-ali">View profile</a>
+              <a class="btn btn-primary btn-sm" href="#booking">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card provider-card">
+            <div class="provider-top">
+              <div class="avatar" aria-hidden="true">SA</div>
+              <div><h3>Safeer Aftab</h3><p class="meta">Electrical</p></div>
+            </div>
+            <p class="meta">Areas: Gulshan-e-Iqbal, Korangi</p>
+            <p class="meta"><span class="rating">★ 4.5</span></p>
+            <span class="badge badge-verified">✓ Verified</span>
+            <div class="provider-actions">
+              <a class="btn btn-outline btn-sm" href="#profile-safeer">View profile</a>
+              <a class="btn btn-primary btn-sm" href="#booking">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card provider-card">
+            <div class="provider-top">
+              <div class="avatar" aria-hidden="true">AA</div>
+              <div><h3>Asia Aziz</h3><p class="meta">Cleaning</p></div>
+            </div>
+            <p class="meta">Areas: Korangi, DHA</p>
+            <p class="meta"><span class="rating">★ 4.2</span></p>
+            <div class="provider-actions">
+              <a class="btn btn-outline btn-sm" href="#profile-asia">View profile</a>
+              <a class="btn btn-primary btn-sm" href="#booking">Book Now</a>
+            </div>
+          </article>
+
+          <article class="card provider-card">
+            <div class="provider-top">
+              <div class="avatar" aria-hidden="true">HB</div>
+              <div><h3>Haleema Bibi</h3><p class="meta">AC Repair</p></div>
+            </div>
+            <p class="meta">Areas: All areas</p>
+            <p class="meta"><span class="rating">★ 4.6</span></p>
+            <span class="badge badge-verified">✓ Verified</span>
+            <div class="provider-actions">
+              <a class="btn btn-outline btn-sm" href="#profile-haleema">View profile</a>
+              <a class="btn btn-primary btn-sm" href="#booking">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. BOOKING FORM ============ -->
+    <section class="section" id="booking">
+      <div class="container narrow">
+        <h2 class="section-title">Book a service</h2>
+
+        <div class="alert alert-success" id="booking-success" role="status">
+          Booking submitted! The provider will confirm your slot shortly.
+        </div>
+
+        <form class="form card" action="#booking-success" method="get">
+          <div class="field">
+            <label for="b-name">Full name</label>
+            <input type="text" id="b-name" name="name" autocomplete="name" placeholder="e.g. Ayesha Khan"
+                   required minlength="3" pattern="[A-Za-z .'\-]{3,}">
+            <span class="error">Enter your full name (letters only, at least 3 characters).</span>
+          </div>
+
+          <div class="field">
+            <label for="b-phone">Phone number</label>
+            <input type="tel" id="b-phone" name="phone" autocomplete="tel" placeholder="0300-1234567"
+                   required pattern="(\+92|0)3[0-9]{2}-?[0-9]{7}">
+            <span class="error">Enter a valid mobile number, e.g. 0300-1234567.</span>
+          </div>
+
+          <div class="field">
+            <label for="b-area">Area</label>
+            <select id="b-area" name="area" required>
+              <option value="">Select your area</option>
+              <option>Gulshan-e-Iqbal</option>
+              <option>North Nazimabad</option>
+              <option>DHA</option>
+              <option>Korangi</option>
+            </select>
+            <span class="error">Please select your area.</span>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="b-date">Date</label>
+              <input type="date" id="b-date" name="date" required min="2026-12-06">
+              <span class="error">Please choose a valid date.</span>
+            </div>
+            <div class="field">
+              <label for="b-slot">Time slot</label>
+              <select id="b-slot" name="slot" required>
+                <option value="">Select a time slot</option>
+                <option>09:00 - 11:00</option>
+                <option>11:00 - 13:00</option>
+                <option>14:00 - 16:00</option>
+                <option>16:00 - 18:00</option>
+              </select>
+              <span class="error">Please select a time slot.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-notes">Notes (optional)</label>
+            <textarea id="b-notes" name="notes" rows="3" maxlength="200" placeholder="Anything the provider should know?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Confirm booking</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ 5. MY BOOKINGS ============ -->
+    <section class="section section-mint" id="my-bookings">
+      <div class="container narrow">
+        <h2 class="section-title">My Bookings</h2>
+        <ul class="booking-list">
+          <li class="booking-item">
+            <div>
+              <h3>Plumbing &middot; Ali Khan</h3>
+              <p>12 Dec 2026 &middot; 11:00 &ndash; 13:00 &middot; Gulshan-e-Iqbal</p>
+            </div>
+            <span class="chip chip-pending">Pending</span>
+          </li>
+          <li class="booking-item">
+            <div>
+              <h3>Cleaning &middot; Sana Fatima</h3>
+              <p>09 Dec 2026 &middot; 09:00 &ndash; 11:00 &middot; DHA</p>
+            </div>
+            <span class="chip chip-confirmed">Confirmed</span>
+          </li>
+          <li class="booking-item">
+            <div>
+              <h3>Electrical &middot; Bilal Hussain</h3>
+              <p>28 Nov 2026 &middot; 14:00 &ndash; 16:00 &middot; Korangi</p>
+            </div>
+            <span class="chip chip-completed">Completed</span>
+          </li>
+          <li class="booking-item">
+            <div>
+              <h3>AC Repair &middot; Haleema Bibi</h3>
+              <p>20 Nov 2026 &middot; 16:00 &ndash; 18:00 &middot; North Nazimabad</p>
+            </div>
+            <span class="chip chip-cancelled">Cancelled</span>
+          </li>
+        </ul>
+        <p class="empty-state">No more bookings. <a href="#providers">Find a provider</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 3. PROVIDER PROFILES (CSS-only modals via :target) ============ -->
+  <div class="modal" id="profile-ali" role="dialog" aria-labelledby="t-ali">
+    <a class="modal-backdrop" href="MAN2.webp" aria-label="Close"></a>
+    <div class="modal-box">
+      <a class="modal-close" href="MAN2.webp" aria-label="Close profile">&times;</a>
+      <div class="pm-head">
+        <div class="avatar avatar-lg" aria-hidden="true">AK</div>
+        <div><h2 id="t-ali">Ali Khan</h2><p class="muted">Plumbing</p><span class="badge badge-verified">✓ Verified</span></div>
+      </div>
+      <dl class="pm-details">
+        <div><dt>Experience</dt><dd>8 years</dd></div>
+        <div><dt>Price range</dt><dd>PKR 800 - 3,000</dd></div>
+        <div><dt>Rating</dt><dd>★ 4.7</dd></div>
+        <div><dt>Areas served</dt><dd>North Nazimabad, Gulshan-e-Iqbal</dd></div>
+      </dl>
+      <a class="btn btn-primary btn-block" href="#booking">Book Now</a>
+    </div>
+  </div>
+
+  <div class="modal" id="profile-safeer" role="dialog" aria-labelledby="t-safeer">
+    <a class="modal-backdrop" href="#providers" aria-label="Close"></a>
+    <div class="modal-box">
+      <a class="modal-close" href="#providers" aria-label="Close profile">&times;</a>
+      <div class="pm-head">
+        <div class="avatar avatar-lg" aria-hidden="true">SA</div>
+        <div><h2 id="t-safeer">Safeer Aftab</h2><p class="muted">Electrical</p><span class="badge badge-verified">✓ Verified</span></div>
+      </div>
+      <dl class="pm-details">
+        <div><dt>Experience</dt><dd>6 years</dd></div>
+        <div><dt>Price range</dt><dd>PKR 700 - 2,500</dd></div>
+        <div><dt>Rating</dt><dd>★ 4.5</dd></div>
+        <div><dt>Areas served</dt><dd>Gulshan-e-Iqbal, Korangi</dd></div>
+      </dl>
+      <a class="btn btn-primary btn-block" href="#booking">Book Now</a>
+    </div>
+  </div>
+
+  <div class="modal" id="profile-asia" role="dialog" aria-labelledby="t-asia">
+    <a class="modal-backdrop" href="#providers" aria-label="Close"></a>
+    <div class="modal-box">
+      <a class="modal-close" href="#providers" aria-label="Close profile">&times;</a>
+      <div class="pm-head">
+        <div class="avatar avatar-lg" aria-hidden="true">AA</div>
+        <div><h2 id="t-asia">Asia Aziz</h2><p class="muted">Cleaning</p></div>
+      </div>
+      <dl class="pm-details">
+        <div><dt>Experience</dt><dd>3 years</dd></div>
+        <div><dt>Price range</dt><dd>PKR 1,200 - 4,000</dd></div>
+        <div><dt>Rating</dt><dd>★ 4.2</dd></div>
+        <div><dt>Areas served</dt><dd>Korangi, DHA</dd></div>
+      </dl>
+      <a class="btn btn-primary btn-block" href="#booking">Book Now</a>
+    </div>
+  </div>
+
+  <div class="modal" id="profile-haleema" role="dialog" aria-labelledby="t-haleema"> <img src="woman1.webp" alt="">
+   <!-- <img src="woman1.webp" alt=""> <a class="modal-backdrop" href="woman1.webp" aria-label="Close"></a> -->
+    <div class="modal-box">
+      <a class="modal-close" href="#providers" aria-label="Close profile">&times;</a>
+      <div class="pm-head">
+        <div class="avatar avatar-lg" aria-hidden="true">HB</div>
+        <div><h2 id="t-haleema">Haleema Bibi</h2><p class="muted">AC Repair</p><span class="badge badge-verified">✓ Verified</span></div>
+      </div>
+      <dl class="pm-details">
+        <div><dt>Experience</dt><dd>10 years</dd></div>
+        <div><dt>Price range</dt><dd>PKR 1,500 - 6,000</dd></div>
+        <div><dt>Rating</dt><dd>★ 4.6</dd></div>
+        <div><dt>Areas served</dt><dd>All areas</dd></div>
+      </dl>
+      <a class="btn btn-primary btn-block" href="#booking">Book Now</a>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo logo-light" href="#home">Sahulat</a>
+        <p>One app for everyday services.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#providers">Providers</a>
+        <a href="#booking">Book</a>
+        <a href="#my-bookings">My Bookings</a>
+      </nav>
+      <p class="copy">&copy; 2026 Sahulat &middot; FemHack 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
